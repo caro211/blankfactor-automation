@@ -17,14 +17,14 @@ public class RetirementAndWealthPage extends PageObject {
     WebElementFacade buttonLetGetStarted;
 
 
-        private void forceScroll() {
+        private void Scroll() {
             evaluateJavascript("window.scrollBy(0, 800);");
             waitFor(500);
             evaluateJavascript("window.scrollBy(0, 800);");
         }
 
         public String getAiMachineLearningText() {
-            forceScroll();
+            Scroll();
             title.waitUntilPresent();
             aiMachineLearningTile.waitUntilPresent();
 
@@ -38,7 +38,7 @@ public class RetirementAndWealthPage extends PageObject {
         }
 
         public void goToLetsGetStarted() {
-            forceScroll();
+            Scroll();
             buttonLetGetStarted.waitUntilClickable().click();
         }
 

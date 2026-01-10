@@ -2,13 +2,11 @@ package pages;
 
 import net.serenitybdd.core.pages.WebElementFacade;
 import net.thucydides.core.pages.PageObject;
-import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.FindBy;
 
 public class HomePage extends PageObject {
 
 
-    private WebDriver driver;
     @FindBy(xpath = "(//span[normalize-space()='Industries'])[2]")
     WebElementFacade industriesMenu;
 
@@ -29,9 +27,6 @@ public class HomePage extends PageObject {
         retirementAndWealth.click();
     }
 
-    public void clickRetirement(){
-       ;
-    }
 
 
 }
